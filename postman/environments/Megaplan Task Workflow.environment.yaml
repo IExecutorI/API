@@ -1,0 +1,10 @@
+name: Megaplan Task Workflow
+values:
+  - key: base_url
+    value: ''
+  - key: auth_token_employee1
+    value: ''
+  - key: auth_token_employee2
+    value: ''
+  - key: task_id
+    value: ''
